@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(#260168, #03051a);
+    padding: 10px;
+}
+
+/* Start Screen */
+.start-screen{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#start-btn{
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #673ab7;
+}
+
+/* Quiz App */
+.app{
+    display: none;
+    background: #fff;
+    width: 90%;
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.header-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.timer-box{
+    display: flex;
+    align-items: center;
+    background: #e0f0ff;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.timer{
+    background: #000;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 5px;
+    margin-left: 8px;
+}
+
+#question-number{
+    background: #000;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+/* Progress bar */
+.timer-progress{
+    width: 100%;
+    height: 6px;
+    background: #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.time-bar{
+    height: 100%;
+    width: 100%;
+    background: #e91e63;
+}
+
+/* Question */
+#question{
+    margin: 15px 0;
+    background: #673ab7;
+    color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Answer buttons */
+.btn{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background: #f8f8f8;
+}
+
+.btn:hover:not([disabled]){
+    background: #000;
+    color: #fff;
+}
+
+.correct{
+    background: #66bb6a;
+}
+
+.incorrect{
+    background: #ff9393;
+}
+
+.btn:disabled{
+    cursor: no-drop;
+}
+
+/* Next & Play Again */
+#nextBtn, #playAgainBtn{
+    display: none;
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #000;
+    color: #fff;
+}
